@@ -1,0 +1,17 @@
+{
+  "name": "lunar-orbit-mern",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Lunar Orbit Consultancy website (MongoDB, Express, React, Node)",
+  "workspaces": ["client", "server"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "concurrently -n api,web -c yellow,cyan \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w client",
+    "start": "npm run start -w server",
+    "seed": "npm run seed -w server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
